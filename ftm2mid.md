@@ -2,13 +2,13 @@ A lua script to convert FamiTracker modules to midi files.
 Currently forked by [@ExecThTs](https://github.com/ExecThTs) and being improved.  
 Found a problem or have a suggestion? Please share by [opening a new issue](https://github.com/ExecThTs/ft-misc-utils/issues/new).
 
-## Current features: 
+## Current features 
 - Will convert entire pattern data and some effects
   - Arps are turned into polyphonic notes
   - Various track settings (speed, tempo, time signature) are followed
 - 0CC-FT features (eg. groove) are mostly compatible
 
-## Additional options:  
+## Additional options  
 - Treat channel volumes as-is rather than as note velocity
 - Map a tracker channel to a MIDI channel
 - Map a DPCM sample to a MIDI percussion note
@@ -22,12 +22,12 @@ Found a problem or have a suggestion? Please share by [opening a new issue](http
 - Choose a different track from the module
 - Change chip master volumes
 - Change the volume of a specific channel
-- Various instrument and note volume processing options:
-  - ADSR modelling:
+- 🆕 Various instrument and note volume processing options:
+  - 🆕 ADSR modelling:
     Uses the middle section starting/ending volume, depending on the volume slope.  
     A volume loop or a level before a release will be considered if either exists. Otherwise uses starting volume if the volume sequence is 'descending' (decay-sustain/release), ending volume if the volume sequence is 'ascending' (attack).  
     If the resulting velocity would be zero then the average of the middle section will be taken.
-  - Treat beginning or average of an instrument volume sequence as note velocity
+  - 🆕 Treat beginning or average of an instrument volume sequence as note velocity
 - Recognize specified instruments as tie notes
 - Force notes to use non-zero velocity and volume
 
