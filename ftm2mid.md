@@ -1,6 +1,6 @@
 A lua script to convert FamiTracker modules to midi files.  
 Currently forked by [@ExecThTs](https://github.com/ExecThTs) and being improved.  
-Found a problem or have a suggestion? Please share by [opening a new issue](https://github.com/ExecThTs/ft-misc-utils/issues/new)
+Found a problem or have a suggestion? Please share by [opening a new issue](https://github.com/ExecThTs/ft-misc-utils/issues/new).
 
 ## Current features: 
 - Will convert entire pattern data and some effects
